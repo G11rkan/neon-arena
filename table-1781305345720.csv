@@ -1,0 +1,4 @@
+﻿Dosya,Boyut,Açıklama
+**[server.js](sandbox:///mnt/agents/output/server.js)**,24 KB,Node.js WebSocket sunucusu
+**[index.html](sandbox:///mnt/agents/output/index.html)**,65 KB,Client (oyun + UI + reklam yerleri)
+**[package.json](sandbox:///mnt/agents/output/package.json)**,255 B,Bağımlılıklar
